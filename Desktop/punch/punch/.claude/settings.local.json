@@ -1,0 +1,17 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(tree:*)",
+      "Bash(npm run build:*)",
+      "Bash(npm install)",
+      "Bash(ls:*)",
+      "Bash(uvicorn app.main:app:*)",
+      "Bash(lsof:*)",
+      "Bash(xargs kill:*)",
+      "Bash(curl:*)",
+      "Bash(python3:*)",
+      "Bash(/Users/harikrishnannandakumar/Desktop/punch/punch/extension/build-icons.py:*)",
+      "Bash(pip install:*)"
+    ]
+  }
+}
